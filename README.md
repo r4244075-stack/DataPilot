@@ -1,6 +1,10 @@
 # DataPilot AI Analyst Agent
 
-A local, professional, and modular Python-based AI Data Analyst application built with Streamlit.
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://datapilot-bnqe2cfxv5gmmutcljmsrb.streamlit.app/)
+
+**Live Web App:** [https://datapilot-bnqe2cfxv5gmmutcljmsrb.streamlit.app/](https://datapilot-bnqe2cfxv5gmmutcljmsrb.streamlit.app/)
+
+A modular Python-based AI Data Analyst & Multi-File Data Intelligence Workspace built with Streamlit.
 
 ---
 
